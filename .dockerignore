@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+*.pyd
+.env
+.git
+tests/
+benchmarks/

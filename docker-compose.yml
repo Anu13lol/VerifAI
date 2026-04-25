@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: mediaguard_db
+    restart: always
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: root
+      POSTGRES_DB: mediaguard
+    ports:
+     - "5433:5432"
+    volumes:
+     - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
