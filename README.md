@@ -14,9 +14,7 @@ Think of it as Shazam for stolen media.
 ---
 
 ## Architecture
-Upload -> C++ Hash Engine(pHash + dHash) -> PostgreSQL + pgvector
-  ↓
-Scan -> Hamming Distance Search -> Match Results + Gemini Threat Report
+Upload -> C++ Hash Engine(pHash + dHash) -> PostgreSQL + pgvector -> Scan -> Hamming Distance Search -> Match Results + Gemini Threat Report
 
 ---
 
